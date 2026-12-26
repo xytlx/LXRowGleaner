@@ -7,7 +7,3 @@ The application code, layout implementation, inline SVG controls, icon, bilingua
 The [public request for table data](https://github.com/blacksmithgu/obsidian-dataview/issues/555) provided context. The [Markdown table specification](https://github.github.com/gfm/#tables-extension-) and [CSV safety guidance](https://owasp.org/www-community/attacks/CSV_Injection) informed behavior. No implementation, product artwork, user posts or sample notes from these sources are included. The supported syntax is documented in the [README](README.md). This is not an official integration or endorsement.
 
 Node.js, Playwright and the browsers are external test tools and are not bundled. Their own licenses apply. The software license grants no rights in users’ notes. Only process and share material you have permission to use. Source filenames are included in exported files.
-
-## 中文说明
-
-程序、界面实现、图标、示例和测试样本为本项目独立制作，按 MIT 许可分发。再分发时请保留许可与版权声明。未捆绑第三方运行库、字体、浏览器或插件。公开问题和格式资料用于了解需求与行为，不包含其代码、帖子正文或素材。用户笔记的权利归原权利人所有，分享 CSV 前请检查内容与文件名。
