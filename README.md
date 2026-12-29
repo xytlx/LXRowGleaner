@@ -1,6 +1,9 @@
 # LXRowGleaner
 
-**Merge tables across Markdown notes** · 0.1.0
+**0.1.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
+**Merge tables across Markdown notes** · 0.1.1
 
 [**Download LXRowGleaner.html**](https://github.com/xytlx/LXRowGleaner/releases/latest/download/LXRowGleaner.html) · [All downloads](https://github.com/xytlx/LXRowGleaner/releases/latest) · [Chinese guide](README.zh-CN.md)
 

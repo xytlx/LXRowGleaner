@@ -1,5 +1,8 @@
 # LXRowGleaner · 多篇笔记表格汇总
 
+**0.1.1**  在离线网页按 **Alt + /**，输入按钮或输入框名称，按回车即可定位。不会自动执行操作。按 Esc 返回。 支持系统的减少动画设置。
+
+
 [下载独立程序](https://github.com/xytlx/LXRowGleaner/releases/latest/download/LXRowGleaner.html) · [English](README.md)
 
 1. 下载 **LXRowGleaner.html**，双击用桌面浏览器打开，无需安装、服务器或账号。首次打开为英文，右上角可切换简体中文。内置的虚构苗圃示例含换列的表和一行缺项，点击问题即可定位。

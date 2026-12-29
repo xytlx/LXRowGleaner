@@ -155,10 +155,10 @@ const Engine = (() => {
 })();
 </script>
 <style>
-:root{--ink:#162f49;--deep:#10283e;--slate:#516579;--rule:#d9e0e4;--page:#fffefa;--warm:#fff3d8;--gold:#ffca75;--amber:#8b5115;--sea:#166b60;--font:"Segoe UI",system-ui,"Microsoft YaHei",sans-serif;--mono:Consolas,"SFMono-Regular",monospace;--display:Georgia,"Times New Roman","Songti SC",serif;--shadow:0 18px 54px #1e385322,0 3px 10px #1e38530c}
+:root{--ink:#162f49;--deep:#10283e;--slate:#516579;--rule:#d9e0e4;--page:#fdfefe;--warm:#def9fc;--gold:#c1d3f9;--amber:#1e57ca;--sea:#166b60;--font:"Segoe UI",system-ui,"Microsoft YaHei",sans-serif;--mono:Consolas,"SFMono-Regular",monospace;--display:Georgia,"Times New Roman","Songti SC",serif;--shadow:0 18px 54px #1e385322,0 3px 10px #1e38530c}
 *{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#92a4b5 transparent}
 body{margin:0;background:#e2e8ec;color:var(--ink);font:14px/1.45 var(--font);padding:clamp(10px,1.55vw,30px);caret-color:var(--amber);font-variant-numeric:tabular-nums}
-::selection{color:var(--deep);background:#ffe3aa}
+::selection{color:var(--deep);background:#aff1f8}
 h1,h2,p{margin:0}
 button,input,select{font:inherit;color:inherit}
 button,select{cursor:pointer}
@@ -177,8 +177,8 @@ aside{background:var(--deep);color:#f3f7fa;display:flex;flex-direction:column;mi
 .brand b{color:var(--gold);font-weight:650}
 .brand>svg{width:42px;height:42px}
 .brand>svg rect{fill:#25435e}
-#open{background:var(--gold);color:var(--deep);margin:0 22px;min-height:44px;font-size:15px;box-shadow:inset 0 1px 0 #ffdeaa,0 3px 7px #06152344}
-#open:hover{background:#ffda98}
+#open{background:var(--gold);color:var(--deep);margin:0 22px;min-height:44px;font-size:15px;box-shadow:inset 0 1px 0 #d8e3fb,0 3px 7px #06152344}
+#open:hover{background:#d2dffb}
 .hint{color:var(--slate);text-align:center;font-size:12px;margin:9px 10px 18px}
 .sidehead,.foot,.toolbar,.top,.intro,.tracehead,.group,.stats,.bar,.actions,.file,.record,.barend{display:flex;align-items:center;gap:10px;min-width:0}
 .sidehead,.foot,.top,.intro,.tracehead,.bar{justify-content:space-between}
@@ -225,7 +225,7 @@ h1{font:600 34px/1.17 var(--display);letter-spacing:-.8px}
 .stats{font-size:14px;color:var(--slate);margin-top:7px;gap:7px;flex-wrap:wrap}
 .stats strong{color:var(--ink);font-weight:650}
 .stats i{width:3px;height:3px;border-radius:50%;background:#778997;margin:0 3px}
-#export{color:#fffaf0;background:var(--ink);box-shadow:0 3px 5px #16365220;padding:0 18px;min-height:43px;font-size:15px}
+#export{color:#f9fafd;background:var(--ink);box-shadow:0 3px 5px #16365220;padding:0 18px;min-height:43px;font-size:15px}
 #export svg{color:var(--gold)}
 #export:hover:not(:disabled){background:#275070}
 .toolbar{margin:0 var(--pad) 14px;gap:12px}
@@ -237,14 +237,14 @@ h1{font:600 34px/1.17 var(--display);letter-spacing:-.8px}
 .columns{flex:1.5;max-width:580px}
 .columns select{font-weight:600}
 .filter{flex:1;max-width:290px;margin-left:auto}
-#issues{color:var(--amber);background:#fff6e6;border:1px solid #e7c999;font-size:13px;min-height:38px;padding:0 11px}
-#issues:hover,#issues[aria-expanded=true]{background:#ffe4b4}
+#issues{color:var(--amber);background:#f4f7fe;border:1px solid #bdcdef;font-size:13px;min-height:38px;padding:0 11px}
+#issues:hover,#issues[aria-expanded=true]{background:#dde8fc}
 #issues.good{color:var(--sea);border-color:#c0d7d0;background:#f1f8f5;opacity:1}
 #notice{margin:0 var(--pad) 12px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--sea);background:#e7f4ee;padding:5px 12px;overflow-wrap:anywhere;border-radius:6px;max-height:84px;overflow:auto;flex:none}
-#notice.bad{background:#ffefe0;color:#843b11}
-#problems{overflow:auto;max-height:125px;background:#fff6e5;margin:0 var(--pad) 12px;flex:none;border:1px solid #e9cf9f;border-radius:8px;padding:6px}
-#problems button{white-space:normal;text-align:left;justify-content:flex-start;padding:5px 10px;gap:12px;color:#783913;font-size:13px;width:100%;overflow-wrap:anywhere}
-#problems button:hover{background:#ffebc6}
+#notice.bad{background:#ecf1fd;color:#174aaf}
+#problems{overflow:auto;max-height:125px;background:#f4f7fe;margin:0 var(--pad) 12px;flex:none;border:1px solid #c3d3f1;border-radius:8px;padding:6px}
+#problems button{white-space:normal;text-align:left;justify-content:flex-start;padding:5px 10px;gap:12px;color:#19459e;font-size:13px;width:100%;overflow-wrap:anywhere}
+#problems button:hover{background:#e6eefd}
 #problems .clip{max-width:32%;flex:none}
 .data{display:flex;flex-direction:column;min-height:156px;flex:1;margin:0 var(--pad);border:1px solid #d2dce1;border-radius:10px;overflow:hidden;background:white}
 .scroll{flex:1;overflow:auto;scroll-padding-top:46px}
@@ -265,9 +265,9 @@ td button .clip{max-width:166px}
 td button small{font:12px var(--mono);color:var(--slate);margin-left:auto}
 tr:hover td{background:#f3f7fa}
 tbody tr{cursor:pointer}
-tr.active td{background:#fff3d8;border-color:#f3d39a}
-tr.active td:first-child{color:#874c0b;font-weight:700;background:#ffdf9e}
-tr.active button,tr.active small{color:#784309}
+tr.active td{background:#def9fc;border-color:#c7d7f8}
+tr.active td:first-child{color:#1350cc;font-weight:700;background:#a3f0f6}
+tr.active button,tr.active small{color:#1148b5}
 tr button:hover:not(:disabled){background:transparent;text-decoration:underline;text-underline-offset:3px}
 .empty{display:grid;place-content:center;gap:12px;height:100%;padding:20px;text-align:center;color:var(--slate)}
 .empty svg{margin:auto;width:34px;height:34px}
@@ -278,7 +278,7 @@ tr button:hover:not(:disabled){background:transparent;text-decoration:underline;
 .tracehead{margin-bottom:8px;font-size:13px}
 .tracehead .group{gap:7px}
 .tracehead strong{white-space:nowrap}
-.ref{font:13px var(--mono);color:#704315;background:var(--warm);padding:2px 6px;border-radius:4px}
+.ref{font:13px var(--mono);color:#1e499e;background:var(--warm);padding:2px 6px;border-radius:4px}
 .tracehead button{font-size:13px;padding:0 5px;min-height:27px;color:var(--slate)}
 .code{margin:0;background:#182f46;border-radius:9px;color:#cad8e5;overflow:auto;font:14px/23px var(--mono);height:115px;padding:0;tab-size:4}
 code{font:inherit}#source{min-width:100%;width:max-content;display:block}
@@ -307,12 +307,12 @@ dialog p strong{display:block;font-size:15px;margin-bottom:3px}
 <aside>
   <div class="brand" aria-label="LXRowGleaner"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="15" fill="#132e48"/>
-  <path d="M12 16a6 6 0 0 1 6-6h25v40H18a6 6 0 0 0-6 5z" fill="#bc8136"/>
-  <path d="M17 15h29l7 7v28H18a6 6 0 0 0-6 5V21a6 6 0 0 1 5-6" fill="#f9c36f"/>
-  <path d="M20 20h26l3 3v22H20z" fill="#fffbef"/>
+  <path d="M12 16a6 6 0 0 1 6-6h25v40H18a6 6 0 0 0-6 5z" fill="#698cd4"/>
+  <path d="M17 15h29l7 7v28H18a6 6 0 0 0-6 5V21a6 6 0 0 1 5-6" fill="#b7cdf8"/>
+  <path d="M20 20h26l3 3v22H20z" fill="#fafcfd"/>
   <path d="M20 28h29m-29 9h29M29 28v17" stroke="#16334d" stroke-width="3"/>
-  <path d="M37 12h9v21l-4.5-3.5L37 33z" fill="#d07b2d"/>
-  <path d="M17 54h34" stroke="#ffedc9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M37 12h9v21l-4.5-3.5L37 33z" fill="#678ede"/>
+  <path d="M17 54h34" stroke="#cdf6fa" stroke-width="3" stroke-linecap="round"/>
 </svg><span><b>LX</b>RowGleaner</span></div>
   <input id="files" type="file" multiple accept=".md,.markdown,.mdown,.txt" hidden>
   <button id="open"></button>
@@ -353,7 +353,7 @@ dialog p strong{display:block;font-size:15px;margin-bottom:3px}
       <button id="toggle" aria-controls="code"></button></div>
     <div class="code" id="code" tabindex="0" role="region"><code id="source"></code></div>
   </section>
-  <div class="foot"><span class="group" id="tip"></span><span>LXRowGleaner 0.1.0</span></div>
+  <div class="foot"><span class="group" id="tip"></span><span>LXRowGleaner 0.1.1</span></div>
 </main>
 </div>
 <dialog id="guide" aria-labelledby="guideTitle">
@@ -911,5 +911,109 @@ window.addEventListener('drop',e=>{
 });
 render();
 </script>
+<style>
+:where(a,button,input,select,textarea,summary,[tabindex],[contenteditable]):focus-visible{
+ outline:3px solid #2256ca!important;outline-offset:2px!important;box-shadow:0 0 0 3px #fff,0 0 0 6px #fff!important
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::after,*::before{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+dialog[data-lx-find][open]{display:block!important;position:fixed!important;inset:0!important;margin:auto!important;width:min(440px,90vw)!important;height:fit-content!important;max-height:88vh!important;box-sizing:border-box!important;padding:22px!important;border:1px solid #aac4ee!important;border-radius:18px!important;background:#fff!important;color:#142849!important;box-shadow:0 18px 68px #09163240!important;text-align:left!important;font:16px/1.5 system-ui,sans-serif!important;overflow:auto!important}
+dialog[data-lx-find]::backdrop{background:#07172b80!important}
+dialog[data-lx-find] strong{font-size:19px;color:#142849!important}
+dialog[data-lx-find] :is(input,button,small,div){position:static!important;max-width:none!important;min-width:0!important;box-sizing:border-box!important;letter-spacing:normal!important;text-transform:none!important;font:15px/1.4 system-ui,sans-serif!important;text-align:left!important;color:#142849!important}
+dialog[data-lx-find] input,dialog[data-lx-find] button{height:auto!important;background:#f1f6fd!important;margin:0!important;padding:8px 12px!important;min-height:36px!important;border-radius:8px!important;border:1px solid transparent!important;white-space:normal!important;overflow-wrap:anywhere!important;cursor:pointer!important}
+dialog[data-lx-find]>button{float:right!important;width:auto!important}
+dialog[data-lx-find] input{display:block!important;width:100%!important;margin:18px 0 10px!important;border-color:#6982ad!important;background:#fff!important;cursor:text!important}
+dialog[data-lx-find] input::placeholder{color:#4a6386!important}
+dialog[data-lx-find] div{display:block!important;max-height:38vh!important;margin:6px -6px!important;padding:6px!important;overflow:auto!important}
+dialog[data-lx-find] button[data-target]{display:block!important;width:100%!important;margin-bottom:6px!important}
+dialog[data-lx-find] button:is(:hover,:focus-visible){background:#173f8a!important;color:#fff!important}
+dialog[data-lx-find] small{display:block!important;font-size:13px!important;color:#455b7c!important}
+@media(forced-colors:active){:focus-visible{outline-color:Highlight!important}}
+</style><script>(function installControlFinder(){
+  const keys = 'button,a[href],input:not([type=hidden]),select,textarea,summary,[contenteditable=true],[tabindex],[role=button]';
+  let dlg;
+  function open(){
+    if(dlg || document.querySelector('dialog[open],[aria-modal="true"]:not([hidden])'))return;
+    const zh = document.documentElement.lang.toLowerCase().startsWith('zh');
+    const previous = document.activeElement;
+    const items=[];
+    for(const el of document.querySelectorAll(keys)){
+      if(el.tabIndex<0 || el.matches(':disabled,[aria-disabled=true]') || el.closest('[hidden],[inert],[aria-hidden=true]') || !el.getClientRects().length || getComputedStyle(el).visibility!=='visible')continue;
+      const label = el.getAttribute('aria-label') || el.labels?.[0]?.textContent || el.title ||
+        el.getAttribute('placeholder') || (el.matches('button,a,summary,[role=button]') ? el.textContent : '') || el.name || el.id;
+      if(!label)continue;
+      const text=label.trim().replace(/\s+/g,' ').slice(0,112);
+      if(text)items.push({el,text});
+    }
+    dlg=document.createElement('dialog');
+    dlg.setAttribute('data-lx-find','');
+    const heading=zh?'查找操作':'Find a control';
+    dlg.setAttribute('aria-label',heading);
+    function child(type,text,parent=dlg){
+      const e=document.createElement(type);
+      if(text)e.textContent=text;
+      parent.append(e);return e;
+    }
+    child('strong',heading);
+    const close=child('button',zh?'关闭':'Close');
+    close.type='button';
+    close.addEventListener('click',dismiss);
+    const input=child('input');
+    input.setAttribute('aria-label',heading);
+    input.autocomplete='off'; input.spellcheck=false;
+    input.placeholder=zh?'输入按钮或输入框名称':'Search buttons and fields';
+    const info=child('small');
+    info.setAttribute('role','status');
+    const list=child('div');
+    const hint=child('small',zh?'回车只移动焦点，Esc 返回。':'Enter moves focus only. Esc returns.');
+    const box=dlg;
+    for(const type of ['click','input','change','keyup'])box.addEventListener(type,e=>e.stopPropagation());
+    function dismiss(){
+      if(!box.open)return;
+      box.close();box.remove();dlg=null;
+      if(previous?.isConnected)previous.focus({preventScroll:true});
+    }
+    function go(el){
+      if(!el?.isConnected)return;
+      dismiss();
+      el.focus({preventScroll:true});
+      el.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+    }
+    function render(){
+      list.replaceChildren();
+      const terms=input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const matches=items.filter(row=>terms.every(t=>row.text.toLowerCase().includes(t)));
+      info.textContent=matches.length?(zh?matches.length+' 个匹配项':matches.length+' matches'):(zh?'没有匹配项，试试更短的词。':'No match. Try a shorter term.');
+      for(const row of matches){
+        const b=child('button',row.text,list);
+        b.type='button';b.setAttribute('data-target','');
+        b.addEventListener('click',()=>go(row.el));
+      }
+    }
+    input.addEventListener('input',render);
+    box.addEventListener('keydown',event=>{
+      if(event.isComposing)return;
+      event.stopPropagation();
+      if(event.key==='Escape'){event.preventDefault();dismiss();return;}
+      if(event.key==='Enter'&&event.target===input){event.preventDefault();list.firstElementChild?.click();return;}
+      if(event.key==='ArrowDown'||event.key==='ArrowUp'){
+        event.preventDefault();
+        const down=event.key==='ArrowDown';
+        const next=event.target===input?(down?list.firstElementChild:list.lastElementChild):(down?event.target.nextElementSibling:event.target.previousElementSibling);
+        (next?.matches('button[data-target]')?next:input).focus();
+      }
+    },true);
+    box.addEventListener('cancel',event=>{event.preventDefault();dismiss();});
+    box.addEventListener('close',()=>{if(dlg===box){box.remove();dlg=null;}},{once:true});
+    document.body.append(box);render();box.showModal();input.focus();
+  }
+  window.addEventListener('keydown',e=>{
+    if(e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.repeat && !e.isComposing && (e.code==='Slash'||e.key==='/')){
+      e.preventDefault();e.stopImmediatePropagation();open();
+    }
+  },true);
+})();</script>
 </body>
 </html>
